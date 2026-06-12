@@ -63,7 +63,6 @@ cd macos-control && chmod +x scripts/*.sh
 | `type.sh "text"` | Type literal ASCII (use the clipboard for non-ASCII) |
 | `key.sh [cmd ctrl alt shift] KEY` | Keys / shortcuts (`return`, `cmd c`, `cmd shift 4`, …) |
 | `app.sh "Name"` | Activate / focus an app |
-| `wechat-send.sh "name" "msg"` | Example of batching a full task into one command |
 
 ## Coordinates
 
@@ -90,11 +89,11 @@ scripts/key.sh return
 
 ## Notes & limitations
 
-- Electron apps (WeChat, Feishu, Slack, VS Code) expose no usable Accessibility tree, so
-  element-by-name lookup doesn't work — use screenshots + the zoom loop.
-- `wechat-send.sh` coordinates are calibrated for one window layout; override with
-  `WX_SEARCH`/`WX_CONTACT`/`WX_INPUT` env vars.
-- Use `key.sh return` (osascript key code) rather than relying on `cliclick`'s Return.
+- Works best with native macOS apps. Electron-based apps (some chat and editor apps) don't
+  expose accessibility data, so locate targets visually with screenshots + the zoom loop.
+- Typing goes through the active input source. Switch to a plain Latin/ABC input source
+  before typing ASCII, or use the clipboard for other text.
+- On multi-monitor setups it captures and controls the main display.
 
 ## Credits & license
 

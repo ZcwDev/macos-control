@@ -97,7 +97,6 @@ In `scripts/` (auto-locate `cliclick` even if not on PATH).
 - **type.sh "text"** — type literal ASCII into the focused field (use clipboard for non-ASCII).
 - **key.sh [cmd ctrl alt shift] KEY** — keys/shortcuts via osascript (return, cmd c, cmd shift 4…).
 - **app.sh "Name"** — activate/focus an app.
-- **wechat-send.sh "联系人" "消息"** — full WeChat send in one command (example of batching).
 
 ## Safety
 

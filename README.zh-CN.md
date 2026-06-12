@@ -60,7 +60,6 @@ cd macos-control && chmod +x scripts/*.sh
 | `type.sh "text"` | 输入纯 ASCII 文本（非 ASCII 请用剪贴板） |
 | `key.sh [cmd ctrl alt shift] KEY` | 按键 / 快捷键（`return`、`cmd c`、`cmd shift 4`……） |
 | `app.sh "Name"` | 激活 / 聚焦某个应用 |
-| `wechat-send.sh "name" "msg"` | 把整个任务压成一条命令的示例 |
 
 ## 坐标换算
 
@@ -86,11 +85,10 @@ scripts/key.sh return
 
 ## 说明与限制
 
-- Electron 应用（微信、飞书、Slack、VS Code）不暴露可用的辅助功能树，按控件名定位无效——
-  请用截图 + 放大循环。
-- `wechat-send.sh` 的坐标是针对某一窗口布局校准的；可用 `WX_SEARCH`/`WX_CONTACT`/`WX_INPUT`
-  环境变量覆盖。
-- 回车请用 `key.sh return`（osascript key code），不要依赖 `cliclick` 的 Return。
+- 对原生 macOS 应用支持最好。基于 Electron 的应用（部分聊天 / 编辑器类）不暴露辅助功能数据，
+  请用截图 + 放大循环来可视化定位目标。
+- 输入会经过当前输入法。输入 ASCII 前请切换到纯英文 / ABC 输入源，其他文本请用剪贴板。
+- 多显示器环境下，截图与操控的是主显示器。
 
 ## 致谢与许可
 

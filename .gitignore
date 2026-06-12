@@ -1,0 +1,8 @@
+# Runtime screenshots (may contain personal/on-screen content)
+/tmp/macos-control/
+*.png
+*.jpg
+*.jpeg
+
+# macOS
+.DS_Store

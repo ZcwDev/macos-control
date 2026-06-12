@@ -1,3 +1,9 @@
+<div align="right">
+
+**English** · [中文](README.zh-CN.md)
+
+</div>
+
 # macos-control
 
 A lightweight **macOS desktop automation** toolkit — control the real mouse, keyboard,
